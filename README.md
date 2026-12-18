@@ -6,9 +6,11 @@
 
 <br />
 
-[![github](https://img.shields.io/badge/SnehaVerm-09090b?style=for-the-badge&logo=github&logoColor=f97316)](https://github.com/SnehaVerm)
-[![projects](https://img.shields.io/badge/projects-09090b?style=for-the-badge&logo=github&logoColor=f97316)](https://github.com/SnehaVerm?tab=repositories)
-[![followers](https://img.shields.io/github/followers/SnehaVerm?style=for-the-badge&logo=github&logoColor=f97316&color=09090b&labelColor=09090b)](https://github.com/SnehaVerm?tab=followers)
+[![GitHub](https://img.shields.io/badge/SnehaVerm-09090b?style=for-the-badge&logo=github&logoColor=f97316)](https://github.com/SnehaVerm)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-09090b?style=for-the-badge&logo=linkedin&logoColor=f97316)](https://www.linkedin.com/in/sneha-verma-983a25338/)
+[![Gmail](https://img.shields.io/badge/Mail-09090b?style=for-the-badge&logo=gmail&logoColor=f97316)](mailto:sv6388385@gmail.com)
+[![Projects](https://img.shields.io/badge/Projects-09090b?style=for-the-badge&logo=github&logoColor=f97316)](https://github.com/SnehaVerm?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/SnehaVerm?style=for-the-badge&logo=github&logoColor=f97316&color=09090b&labelColor=09090b)](https://github.com/SnehaVerm?tab=followers)
 
 </div>
 
