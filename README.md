@@ -46,7 +46,7 @@ where anyone can become the main character of their own illustrated story.
 
 <img src="https://streak-stats.demolab.com?user=SnehaVerm&hide_border=true&background=00000000&stroke=3f3f46&ring=c2410c&fire=f97316&currStreakLabel=c2410c&sideLabels=8b949e&dates=71717a&currStreakNum=ea580c&sideNums=ea580c" width="46%" alt="github streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SnehaVerm&bg_color=00000000&color=8b949e&title_color=c2410c&line=c2410c&point=f97316&area=true&area_color=ea580c&hide_border=true&custom_title=the%20last%2031%20days" width="92%" alt="contribution graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SnehaVerm&bg_color=00000000&color=8b949e&title_color=c2410c&line=c2410c&point=f97316&area=true&area_color=ea580c&hide_border=true&custom_title=the%20last%2031%20days" width="92%" alt="contribution graph" />
 
 </div>
 
