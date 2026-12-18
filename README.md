@@ -1,57 +1,133 @@
 <div align="center">
-<a href="https://github.com/SnehaVerm?tab=repositories"><img src="assets/banner.svg" width="100%" alt="Sneha Verma · full-stack developer · final-year CSE student in Prayagraj"></a>
-<br><br>
-<a href="#projects"><img width="19%" src="assets/work.svg" alt="Projects"></a>
-<a href="https://github.com/SnehaVerm?tab=repositories"><img width="19%" src="assets/github.svg" alt="GitHub repositories"></a>
-<a href="#activity"><img width="19%" src="assets/activity-link.svg" alt="Activity"></a>
-<a href="#stack"><img width="19%" src="assets/stack.svg" alt="Stack"></a>
+
+<a href="https://github.com/SnehaVerm">
+<img src="assets/banner.svg" alt="Sneha Verma — build more. break more. fix more." width="100%">
+</a>
+
+<br />
+
+[![github](https://img.shields.io/badge/SnehaVerm-09090b?style=for-the-badge&logo=github&logoColor=f97316)](https://github.com/SnehaVerm)
+[![projects](https://img.shields.io/badge/projects-09090b?style=for-the-badge&logo=github&logoColor=f97316)](https://github.com/SnehaVerm?tab=repositories)
+[![followers](https://img.shields.io/github/followers/SnehaVerm?style=for-the-badge&logo=github&logoColor=f97316&color=09090b&labelColor=09090b)](https://github.com/SnehaVerm?tab=followers)
+
 </div>
 
 ---
 
-i’m sneha, a final-year computer science student at ucer, prayagraj. i build web apps with react, node.js and python.
+i'm sneha, a final-year computer science student at ucer, prayagraj.
+i build full-stack applications, experiment with artificial intelligence
+and turn ideas into working products.
 
-my latest project, [mystory ai](https://github.com/SnehaVerm/MyStory-AI), started with a question. what if you could step into a book as its main character? now you can choose a world, turn the pages and watch each scene take shape as you read.
+currently exploring generative ai, real-time applications, machine
+learning and scalable backend development.
 
-## projects
+my latest project is [mystory ai](https://github.com/SnehaVerm/MyStory-AI),
+where anyone can become the main character of their own illustrated story.
 
-| project | what i built |
+## shipped
+
+| | |
 | :--- | :--- |
-| **[mystory ai](https://github.com/SnehaVerm/MyStory-AI)** | a storybook creator with eight worlds, five languages and on-demand illustrations. readers can listen, bookmark a page or save the finished book as a pdf. |
-| **[warmconnect](https://github.com/SnehaVerm/WarmConnect)** | a winter donation platform for sharing blankets and warm clothing. donors can follow updates through notifications and see the impact of contributions. |
-| **[wanderlust](https://github.com/SnehaVerm/Airbnb-project)** | a place to list stays, browse locations on a map and leave reviews. owners can manage their own photos and listings. |
-| **[apna video call](https://github.com/SnehaVerm/Apna-Video-Call)** | a video meeting app with room-based messaging, typing indicators and live join and leave events. |
-| **[student performance](https://github.com/SnehaVerm/Student_Performance_Prediction)** | a flask app that estimates final grades from study habits and attendance. i compared linear regression, random forest and xgboost during my internship at mnnit allahabad. |
-| **[resumeai](https://github.com/SnehaVerm/AI-resume-and-cover-letter-generator)** | a writing tool that turns a single set of education, skills and experience details into a résumé and a matching cover letter. |
-| **[zerodha clone](https://github.com/SnehaVerm/Zerodha-Clone)** | a react trading dashboard backed by an express api for viewing holdings and recording sample orders. |
+| **[mystory ai](https://github.com/SnehaVerm/MyStory-AI)** | personalized ai storytelling platform with 8 universes, 5 languages, ai illustrations, voice narration and interactive storybooks. |
+| **[warmconnect](https://github.com/SnehaVerm/WarmConnect)** | a winter donation platform connecting people through blanket and clothing donations, impact tracking and notifications. |
+| **[wanderlust](https://github.com/SnehaVerm/Airbnb-project)** | full-stack accommodation platform with interactive maps, authentication, image uploads, reviews and property management. |
+| **[apna video call](https://github.com/SnehaVerm/Apna-Video-Call)** | real-time video conferencing application with live messaging and room-based communication. |
+| **[zerodha clone](https://github.com/SnehaVerm/Zerodha-Clone)** | trading dashboard with portfolio holdings, sample order management and backend api integration. |
+| **[student performance prediction](https://github.com/SnehaVerm/Student_Performance_Prediction)** | machine learning application comparing linear regression, random forest and xgboost to predict academic performance. |
+| **[resume ai](https://github.com/SnehaVerm/AI-resume-and-cover-letter-generator)** | an ai-powered resume and cover letter generator built with python, flask and generative ai. |
 
-## activity
+## the receipts
 
 <div align="center">
-<img src="assets/stats.svg" width="48%" alt="9 public repositories, 51 commits in 2026, 22 in December">
-<img src="assets/peak.svg" width="48%" alt="Busiest day of the past year, 20 commits on 24 October 2026">
-<br><br>
-<img src="assets/activity.svg" width="97%" alt="22 commits in the last 31 days, including 14 on 18 December">
+
+<img src="https://github-readme-stats.vercel.app/api?username=SnehaVerm&show_icons=true&hide_border=true&bg_color=00000000&title_color=c2410c&icon_color=f97316&text_color=8b949e&hide=issues&custom_title=the%20account" width="46%" alt="github statistics" />
+
+<img src="https://streak-stats.demolab.com?user=SnehaVerm&hide_border=true&background=00000000&stroke=3f3f46&ring=c2410c&fire=f97316&currStreakLabel=c2410c&sideLabels=8b949e&dates=71717a&currStreakNum=ea580c&sideNums=ea580c" width="46%" alt="github streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SnehaVerm&bg_color=00000000&color=8b949e&title_color=c2410c&line=c2410c&point=f97316&area=true&area_color=ea580c&hide_border=true&custom_title=the%20last%2031%20days" width="92%" alt="contribution graph" />
+
 </div>
 
-<sub>snapshot of default-branch commits across my nine public repositories, through 18 dec 2026 (utc). [see current activity ↗](https://github.com/SnehaVerm?tab=overview)</sub>
+## milestones
+
+| | |
+| ---: | :--- |
+| **2027** | b.tech computer science and engineering, ucer prayagraj |
+| **2026** | artificial intelligence and machine learning internship at mnnit allahabad |
+| **5th** | top coders competition, ucer × e-box |
+| **7** | featured full-stack and ai projects |
+| **8** | interactive universes built into mystory ai |
+| **5** | supported storytelling languages |
 
 ## stack
 
-<img src="assets/tools0.svg" width="92%" alt="JavaScript, React, Node.js, Express, MongoDB, Tailwind CSS"><br>
-<img src="assets/tools1.svg" width="92%" alt="Python, Flask, scikit-learn, XGBoost, Git, Socket.IO">
+<p>
+
+<img src="https://img.shields.io/badge/javascript-09090b?style=flat-square&logo=javascript&logoColor=f97316" alt="javascript" />
+<img src="https://img.shields.io/badge/react-09090b?style=flat-square&logo=react&logoColor=f97316" alt="react" />
+<img src="https://img.shields.io/badge/node.js-09090b?style=flat-square&logo=nodedotjs&logoColor=f97316" alt="node" />
+<img src="https://img.shields.io/badge/express-09090b?style=flat-square&logo=express&logoColor=f97316" alt="express" />
+<img src="https://img.shields.io/badge/mongodb-09090b?style=flat-square&logo=mongodb&logoColor=f97316" alt="mongodb" />
+<img src="https://img.shields.io/badge/python-09090b?style=flat-square&logo=python&logoColor=f97316" alt="python" />
+<img src="https://img.shields.io/badge/flask-09090b?style=flat-square&logo=flask&logoColor=f97316" alt="flask" />
+<img src="https://img.shields.io/badge/java-09090b?style=flat-square&logo=openjdk&logoColor=f97316" alt="java" />
+<img src="https://img.shields.io/badge/c++-09090b?style=flat-square&logo=cplusplus&logoColor=f97316" alt="c++" />
+<img src="https://img.shields.io/badge/html5-09090b?style=flat-square&logo=html5&logoColor=f97316" alt="html" />
+<img src="https://img.shields.io/badge/css3-09090b?style=flat-square&logo=css&logoColor=f97316" alt="css" />
+<img src="https://img.shields.io/badge/tailwind-09090b?style=flat-square&logo=tailwindcss&logoColor=f97316" alt="tailwind" />
+<img src="https://img.shields.io/badge/bootstrap-09090b?style=flat-square&logo=bootstrap&logoColor=f97316" alt="bootstrap" />
+<img src="https://img.shields.io/badge/socket.io-09090b?style=flat-square&logo=socketdotio&logoColor=f97316" alt="socket.io" />
+<img src="https://img.shields.io/badge/mysql-09090b?style=flat-square&logo=mysql&logoColor=f97316" alt="mysql" />
+<img src="https://img.shields.io/badge/scikit--learn-09090b?style=flat-square&logo=scikitlearn&logoColor=f97316" alt="machine learning" />
+<img src="https://img.shields.io/badge/pandas-09090b?style=flat-square&logo=pandas&logoColor=f97316" alt="pandas" />
+<img src="https://img.shields.io/badge/numpy-09090b?style=flat-square&logo=numpy&logoColor=f97316" alt="numpy" />
+<img src="https://img.shields.io/badge/gemini-09090b?style=flat-square&logo=googlegemini&logoColor=f97316" alt="gemini" />
+<img src="https://img.shields.io/badge/git-09090b?style=flat-square&logo=git&logoColor=f97316" alt="git" />
+<img src="https://img.shields.io/badge/github-09090b?style=flat-square&logo=github&logoColor=f97316" alt="github" />
+<img src="https://img.shields.io/badge/render-09090b?style=flat-square&logo=render&logoColor=f97316" alt="render" />
+
+</p>
+
+i learn by building, debugging and coming back with a better version.
+
+## currently exploring
+
+- generative ai and intelligent applications
+- data structures and algorithms
+- backend architecture and system design
+- real-time communication
+- open source development
 
 <details>
-<summary><strong>behind the code</strong></summary>
 
-- **my favourite design decision** — in mystory ai, the reader requests an illustration only when a page opens. returning to a page reuses the saved image.
-- **team coding** — my teammates and i placed fifth at the ucer top coders competition with e-box.
-- **what i’m looking for** — software engineering and applied ai internships where i can work on both the product and the code behind it.
+<summary><b>more about me</b> — beyond the repositories</summary>
+
+<br />
+
+| | |
+| :--- | :--- |
+| education | b.tech in computer science and engineering |
+| college | united college of engineering and research |
+| university | aktu |
+| location | prayagraj, india |
+| interests | full-stack development, machine learning and generative ai |
+| opportunities | software engineering and ai engineering internships |
+| career goal | building software that solves everyday problems |
 
 </details>
 
----
-
 <div align="center">
-<sub><a href="https://github.com/SnehaVerm?tab=repositories">all repositories ↗</a> &nbsp; · &nbsp; profile layout inspired by <a href="https://github.com/creation22">@creation22</a></sub>
+
+<br />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SnehaVerm&layout=compact&hide_border=true&bg_color=00000000&title_color=c2410c&text_color=8b949e&langs_count=8&custom_title=what%20i%20build%20with" height="165" alt="most used languages" />
+
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=SnehaVerm&style=flat-square&color=c2410c&label=people+who+scrolled+this+far" alt="profile views" />
+
+<br /><br />
+
+<sub>always learning. always building.</sub>
+
 </div>
